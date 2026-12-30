@@ -1,0 +1,8 @@
+{
+  "name": "shayan",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "hyperframes": "^0.10.82"
+  }
+}
